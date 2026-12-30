@@ -1,0 +1,23 @@
+Illumina ReLIT: licence
+
+Illumina ReLIT is an unofficial, fan-made modification for the game Sudeki. It is not affiliated with, sponsored by or endorsed by Climax, Microsoft or any other
+developer, publisher or rights holder of Sudeki, nor by Valve (Steam) or GOG. Sudeki, its characters, names, pictures and sounds belong to their owners; all
+other names and trademarks belong to theirs. This licence gives no rights to any of them. Illumina ReLIT works only with a copy of Sudeki you own; the game is
+not part of it.
+
+1. You may install and use Illumina ReLIT free of charge, for yourself and on as many computers as you like.
+2. You may make and publish pictures, videos and streams with it, also ones that earn money.
+3. You may make mods with it and its modding tools. What you make yourself is yours; you decide how it is shared. The templates, example mods and scripts in the
+   folder "modding tools" may be changed and used in your own mods, except what the list of the works of others (Readme.txt in this folder) names.
+4. You may not sell Illumina ReLIT or charge for access to it. You may not upload it elsewhere, whole or in parts, or publish changed versions of its programs,
+   without permission; a link to the official download is welcome.
+5. The works of others in Illumina ReLIT keep their own licences, which are in this folder. Where one of them allows more than this licence, it counts for that
+   work. The Blender add-on (modding tools\blender\sudeki_bridge) is under the GNU General Public License, version 3 or later, and not under this licence.
+6. Illumina ReLIT is provided "as is", without warranty of any kind. As far as the law allows, its author is not liable for any damage that comes from using it.
+
+
+Français : Illumina ReLIT est un projet de fans non officiel. Il n'est ni affilié aux développeurs, éditeurs ou ayants droit de Sudeki, ni approuvé par eux.
+Deutsch: Illumina ReLIT ist ein inoffizielles Fanprojekt. Es steht in keiner Verbindung zu den Entwicklern, Herausgebern oder Rechteinhabern von Sudeki und wird von ihnen nicht unterstützt.
+Español: Illumina ReLIT es un proyecto de fans no oficial. No está afiliado a los desarrolladores, editores o titulares de los derechos de Sudeki ni cuenta con su respaldo.
+Italiano: Illumina ReLIT è un progetto non ufficiale dei fan. Non è affiliato agli sviluppatori, agli editori o ai titolari dei diritti di Sudeki, né approvato da loro.
+Русский: Illumina ReLIT — неофициальный фанатский проект. Он не связан с разработчиками, издателями и правообладателями Sudeki и не одобрен ими.
